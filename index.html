@@ -1,148 +1,210 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>14 e 9 Anos de Andrey e Raul - Confirmação</title>
+  <title>Convocação Tricolor • Andrey &amp; Raul</title>
   <style>
-    * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    body {
+    :root {
+      --spfc-red: #C8102E;
+      --spfc-black: #111111;
+      --spfc-white: #FFFFFF;
+      --spfc-gray: #2A2A2A;
+      --spfc-muted: #D4D4D4;
+    }
+
+    * {
+      box-sizing: border-box;
       margin: 0;
-      padding: 20px;
-      background: linear-gradient(135deg, #004D98 0%, #A50044 100%);
-      color: #fff;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    body {
       min-height: 100vh;
+      background: linear-gradient(180deg, #111111 0%, #1a1a1a 100%);
+      color: var(--spfc-white);
       display: flex;
       justify-content: center;
-      align-items: center;
+      padding: 20px;
     }
+
     .card {
-      background: rgba(12, 20, 38, 0.95);
-      border: 3px solid #EDBB00;
-      border-radius: 16px;
-      max-width: 450px;
       width: 100%;
-      padding: 28px 24px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
-      text-align: center;
+      max-width: 600px;
+      background: var(--spfc-black);
+      border-top: 5px solid var(--spfc-red);
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(200, 16, 46, 0.4);
     }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
     .badge {
-      background: #EDBB00;
-      color: #0c1426;
-      font-weight: bold;
-      padding: 6px 14px;
-      border-radius: 20px;
-      font-size: 13px;
       display: inline-block;
+      padding: 6px 14px;
+      background: var(--spfc-red);
+      color: var(--spfc-white);
+      font-size: 0.85rem;
+      font-weight: bold;
+      border-radius: 20px;
       margin-bottom: 12px;
       text-transform: uppercase;
+      letter-spacing: 1px;
     }
+
     h1 {
-      margin: 0 0 8px;
-      font-size: 26px;
-      color: #EDBB00;
+      font-size: 2.2rem;
+      margin-bottom: 5px;
+      color: var(--spfc-white);
+    }
+
+    h1 span {
+      color: var(--spfc-red);
+    }
+
+    .invitation-text {
+      line-height: 1.7;
+      color: var(--spfc-muted);
+      margin-bottom: 30px;
+      text-align: justify;
+      font-size: 1.05rem;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .rsvp-section {
+      background: var(--spfc-gray);
+      padding: 24px;
+      border-radius: 8px;
+      border-left: 4px solid var(--spfc-red);
+    }
+
+    .rsvp-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 16px;
+      text-align: center;
+      color: var(--spfc-white);
       text-transform: uppercase;
     }
-    p.sub {
-      margin: 0 0 20px;
-      font-size: 15px;
-      color: #e2e8f0;
-      line-height: 1.4;
+
+    .form-group {
+      margin-bottom: 16px;
     }
-    .info-box {
-      background: rgba(255, 255, 255, 0.08);
-      border-left: 4px solid #EDBB00;
-      padding: 12px 16px;
-      border-radius: 8px;
-      text-align: left;
-      margin-bottom: 20px;
-      font-size: 14px;
-      line-height: 1.6;
-    }
+
     label {
       display: block;
-      text-align: left;
-      font-size: 14px;
-      font-weight: 600;
+      font-size: 0.95rem;
       margin-bottom: 6px;
-      color: #EDBB00;
+      color: var(--spfc-muted);
     }
+
     input, select {
       width: 100%;
       padding: 12px;
-      margin-bottom: 16px;
-      border-radius: 8px;
-      border: 1px solid #334155;
-      background: #1e293b;
+      border: 1px solid #444;
+      border-radius: 6px;
+      background: #000;
       color: #fff;
-      font-size: 15px;
+      font-size: 1.05rem;
     }
-    button {
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--spfc-red);
+    }
+
+    .btn-whatsapp {
+      display: block;
       width: 100%;
-      padding: 14px;
-      background: #EDBB00;
-      color: #0c1426;
+      padding: 16px;
+      background: #25D366;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+      margin-top: 20px;
+      font-size: 1.1rem;
+      transition: background 0.2s;
       border: none;
-      border-radius: 8px;
-      font-size: 16px;
-      font-weight: bold;
       cursor: pointer;
-      text-transform: uppercase;
-      transition: transform 0.1s;
     }
-    button:active { transform: scale(0.98); }
+
+    .btn-whatsapp:hover {
+      background: #20BA5A;
+    }
+
     .footer {
-      margin-top: 18px;
-      font-size: 13px;
-      color: #94a3b8;
-      font-weight: bold;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <div class="badge">Convocação Oficial • FC Barcelona</div>
-    <h1>14 e 9 Anos de Andrey e Raul</h1>
-    <p class="sub">Vista o manto blaugrana e venha entrar em campo com a gente nessa comemoração!</p>
 
-    <div class="info-box">
-      <strong>📅 Data:</strong> 12 de Janeiro<br>
-      <strong>⏰ Horário:</strong> A partir das 9:00<br>
-      <strong>📍 Local:</strong> Chácara Três Irmãs
+  <main class="card">
+    <header class="header">
+      <span class="badge">Convocação Oficial • São Paulo FC</span>
+      <h1>Andrey <span>&amp;</span> Raul</h1>
+    </header>
+
+    <div class="invitation-text">
+      Prepare o coração e vista o manto, pois o grande dia está chegando! Temos uma convocação especial para celebrar em grande estilo. A festa vai se transformar em um verdadeiro estádio de alegria. É dia de comemorar os 14 anos do Andrey e os 9 anos do Raul. Assim como o São Paulo Futebol Clube, essa festa é feita de muita garra e tradição. O Tricolor Paulista nos ensina que vencer é bom, mas celebrar junto é melhor ainda. Entre risadas, resenha e muita diversão, vamos fazer dessa data um título inesquecível. Afinal, quem tem sangue vermelho, branco e preto sabe como fazer uma festa gigante. O Andrey e o Raul são os craques do dia e merecem uma torcida de peso. Vai ter comida boa, bebida gelada e aquela energia que só o MorumBIS conhece. Deixe a tristeza no banco de reservas e entre em campo para comemorar. Traga sua família, seus amigos e toda a sua vibração positiva. Não importa o placar lá fora, aqui dentro a vitória da amizade já está garantida. O São Paulo é grande por sua história, e essa festa será grande pela nossa união. Vai ser um verdadeiro show de bola do primeiro ao último minuto. Vista as cores da paixão e venha fazer parte dessa comemoração épica. O apito inicial está marcado — não chegue atrasado! Confirme sua presença no WhatsApp e garanta o seu lugar na arquibancada. Porque quando a família se reúne, a emoção é digna de final de campeonato. Parabéns, Andrey e Raul! Que o ano de vocês seja cheio de glórias — Vamos, Tricolor!
     </div>
 
-    <form id="rsvpForm">
-      <label for="nome">Seu Nome Completo</label>
-      <input type="text" id="nome" placeholder="Digite seu nome..." required />
+    <form class="rsvp-section" id="rsvpForm">
+      <div class="rsvp-title">Confirme sua Presença</div>
+      
+      <div class="form-group">
+        <label for="nome">Seu Nome Completo:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="acompanhantes">Quantidade de Acompanhantes:</label>
+        <select id="acompanhantes">
+          <option value="Vou sozinho(a)">Vou sozinho(a)</option>
+          <option value="Levarei 1 acompanhante">Levarei 1 acompanhante</option>
+          <option value="Levarei 2 acompanhantes">Levarei 2 acompanhantes</option>
+          <option value="Levarei 3 acompanhantes">Levarei 3 acompanhantes</option>
+          <option value="Levarei 4 ou mais acompanhantes">Levarei 4 ou mais acompanhantes</option>
+        </select>
+      </div>
 
-      <label for="acompanhantes">Quantidade de Acompanhantes</label>
-      <select id="acompanhantes">
-        <option value="Vou sozinho(a)">Vou sozinho(a)</option>
-        <option value="Levarei 1 acompanhante">Levarei 1 acompanhante</option>
-        <option value="Levarei 2 acompanhantes">Levarei 2 acompanhantes</option>
-        <option value="Levarei 3 acompanhantes">Levarei 3 acompanhantes</option>
-        <option value="Levarei 4 ou mais acompanhantes">Levarei 4 ou mais acompanhantes</option>
-      </select>
-
-      <button type="submit">Confirmar Presença no WhatsApp</button>
+      <button type="submit" class="btn-whatsapp">CONFIRMAR NO WHATSAPP</button>
     </form>
 
-    <div class="footer">Visca el Barça! 🔵🔴</div>
-  </div>
+    <div class="footer">
+      São Paulo Futebol Clube • O Mais Querido do MorumBIS
+    </div>
+  </main>
 
   <script>
     document.getElementById('rsvpForm').addEventListener('submit', function(e) {
       e.preventDefault();
-      const numeroWhatsApp = "5515998196256"; 
       
+      // Substitua pelo seu número de telefone com DDD (apenas números)
+      const numeroWhatsApp = '5515998196256'; 
+
       const nome = document.getElementById('nome').value.trim();
       const acompanhantes = document.getElementById('acompanhantes').value;
+
+      const mensagem = `Olá! Gostaria de confirmar minha presença na comemoração do Andrey e do Raul. Meu nome é ${nome} e ${acompanhantes}.`;
       
-      const mensagem = `Olá! Estou confirmando minha presença na festa de 14 e 9 anos do Andrey e do Raul! 🔵🔴⚽\n\n*Nome:* ${nome}\n*Acompanhantes:* ${acompanhantes}\n*Data:* 12 de Janeiro, a partir das 9:00\n*Local:* Chácara Três Irmãs`;
-      
-      const url = `https://wa.me{numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+      const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
       window.open(url, '_blank');
     });
   </script>
 </body>
 </html>
+```
