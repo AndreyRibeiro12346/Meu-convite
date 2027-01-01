@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -100,6 +99,48 @@
       color: var(--spfc-muted);
       font-size: 0.95rem;
       line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .pix-box {
+      background: rgba(0, 0, 0, 0.6);
+      border: 1px dashed var(--spfc-red);
+      padding: 12px;
+      border-radius: 6px;
+      display: inline-block;
+      width: 100%;
+    }
+
+    .pix-key {
+      font-family: monospace;
+      font-size: 1.1rem;
+      color: #25D366;
+      font-weight: bold;
+      word-break: break-all;
+    }
+
+    .audio-section {
+      background: #1a1a1a;
+      border: 1px solid var(--spfc-gray);
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .audio-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: var(--spfc-white);
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 5px;
+      filter: invert(100%) hue-rotate(180deg);
     }
 
     .rsvp-section {
@@ -182,14 +223,26 @@
     </header>
 
     <div class="invitation-text">
-      Prepare o coração e vista o manto, pois o grande dia está chegando! Temos uma convocação especial para celebrar em grande estilo. A festa vai se transformar em um verdadeiro estádio de alegria. É dia de comemorar os 14 anos do Andrey e os 9 anos do Raul. Assim como o São Paulo Futebol Clube, essa festa é feita de muita garra e tradição. O Tricolor Paulista nos ensina que vencer é bom, mas celebrar junto é melhor ainda. Entre risadas, resenha e muita diversão, vamos fazer dessa data um título inesquecível. Afinal, quem tem sangue vermelho, branco e preto sabe como fazer uma festa gigante. O Andrey e o Raul são os craques do dia e merecem uma torcida de peso. Vai ter comida boa, bebida gelada e aquela energia que só o MorumBIS conhece. Deixe a tristeza no banco de reservas e entre em campo para comemorar. Traga sua família, seus amigos e toda a sua vibração positiva. Não importa o placar lá fora, aqui dentro a vitória da amizade já está garantida. O São Paulo é grande por sua história, e essa festa será grande pela nossa união. Vai ser um verdadeiro show de bola do primeiro ao último minuto. Vista as cores da paixão e venha fazer parte dessa comemoração épica. O apito inicial está marcado — não chegue atrasado! Confirme sua presença no WhatsApp e garanta o seu lugar na arquibancada. Porque quando a família se reúne, a emoção é digna de final de campeonato. Parabéns, Andrey e Raul! Que o ano de vocês seja cheio de glórias — Vamos, Tricolor!
+      Prepare o coração e vista o manto, pois o grande dia está chegando! Temos uma convocação especial para celebrar em grande estilo. A festa vai se transformar em um verdadeiro estádio de alegria. É dia de comemorar os 14 anos do Andrey e os 9 anos do Raul. Assim como o São Paulo Futebol Clube, essa festa é feita de muita garra e tradição. O Tricolor Paulista nos ensina que vencer é bom, mas celebrar junto é melhor ainda. Entre risadas, resenha e muita diversão, vamos fazer dessa data um título inesquecível. Afinal, quem tem sangue vermelho, branco e preto sabe como fazer uma festa gigante. O Andrey e o Raul são os craques do dia e merecem uma torcida de peso. Vai ter comida boa, bebida gelada e aquela energia que só o MorumBIS conhece. Deixe a tristeza no banco de reservas e entre em campo para comemorar. Traga sua família, seus amigos e toda a sua vibração positiva. Não importa o placar lá fora, aqui dentro a vitória da amizade já está garantida. O São Paulo é grande por sua história, e essa festa será grande pela nossa união. Vai ser um verdadeiro show de bola do primeiro ao último minuto. Vista as cores da paixão e venha fazer parte dessa comemoração épica. O apito inicial está marcado — não chegue atrasado! Confirme sua presencia no WhatsApp e garanta o seu lugar na arquibancada. Porque quando a família se reúne, a emoção é digna de final de campeonato. Parabéns, Andrey e Raul! Que o ano de vocês seja cheio de glórias — Vamos, Tricolor!
     </div>
 
     <section class="gift-section">
       <div class="gift-title">Sugestão de Presente</div>
       <p class="gift-text">
-        Se quiser nos presentear, aceitamos <strong>Pix</strong> para o cofrinho, <strong>bola de futebol</strong> ou <strong>camiseta</strong> (de preferência do Tricolor!).
+        Aceitamos <strong>bola de futebol</strong>, <strong&gt;camiseta</strong> do Tricolor, ou uma contribuição via Pix para o nosso cofrinho!
       </p>
+      <div class="pix-box">
+        <div style="font-size: 0.8rem; color: #aaa; margin-bottom: 4px;">Chave Pix (Copie e Cole):</div>
+        <div class="pix-key">SUA_CHAVE_PIX_AQUI</div>
+      </div>
+    </section>
+
+    <section class="audio-section">
+      <div class="audio-title">🔊 Hino do Tricolor</div>
+      <audio controls>
+        <source src="https://raw.githubusercontent.com/mediaelement/mediaelement-files/master/AirAvril.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+      </audio>
     </section>
 
     <form class="rsvp-section" id="rsvpForm">
